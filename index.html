@@ -3,41 +3,141 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Arslon Mebel - Sifatli Mebellar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arslon Mebel</title>
     <link rel="stylesheet" href="style.css">
-</head>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            background: #fff8ee;
+            text-align: center
+        }
+
+        header {
+            background: #8b4513;
+            color: #fff;
+            padding: 30px 15px
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin: 0
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            padding: 20px
+        }
+
+        .card {
+            background: #fff;
+            width: 280px;
+            padding: 15px;
+            border-radius: 18px;
+            box-shadow: 0 4px 15px #ddd
+        }
+
+        .card .rasm {
+            font-size: 60px
+        }
+
+        .narx {
+            color: #8b4513;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 10px 0
+        }
+
+        .btn {
+            display: block;
+            background: #8b4513;
+            color: #fff;
+            padding: 12px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold
+        }
+
+        footer {
+            background: #333;
+            color: #fff;
+            padding: 20px
+        }
+    </style>
 
 <body>
 
-
-    <header>
-        <h1>ARSLON MEBEL</h1>
-        <p>Sifatli mebellar - Arzon narxlarda!</p>
-        <a href="mebel.html" class="tugma">Mebellarni Ko'rish</a>
+    <header>Arslon Mebel
+        <p>Sifatli va zamonaviy mebellar - Arzon narxlarda!</p>
     </header>
 
-    <main>
-        <div class="mebel-quti">
-            <h2>Biz haqimizda</h2>
-            <p>Bizda eng sifatli va arzon mebellar bor!</p>
-            <p>Yetkazib berish - Bepul!</p>
+
+
+    <div class="cards">
+        <div class="card">
+            <div class="rasm"></div>
+            <h3>Divan - Yumshoq Lux</h3>
+            <p>3 kishilik, yumshoq</p>
+            <div class="narx">4 500 000 so'm</div>
+            <a class="btn"  href="https://t.me/Arslon_Mebel_bot?text=Salom! Divan Yumshoq Lux ni olmoqchiman">Buyurtma</a>
         </div>
 
 
-        <div class="mebel-quti">
-            <h2>Nega Biz</h2>
-            <p>Sifatli material</p>
-            <p>Arzon narx</p>
-            <p>Tez yetkazib berish</p>
+
+        <div class="card">
+
+            <div class="rasm"></div>
+            <h3>Divan - Burchakli</h3>
+            <p>Katta oila uchun</p>
+            <div class="narx">6 800 000 so'm</div>
+            <a class="btn" href="https://t.me/Arslon_Mebel_bot?text=Salom! Divan Burchakli ni olmoqchiman">Buyurtma</a>
         </div>
-    </main>
 
-    <footer>
-        <p>Tel: +99894 167 10 28</p>
-        <p>Manzil: Toshkent shahri</p>
-        <a href="https://t.me/jamshidbek_durdiyev" class="tugma yashil">Telegramdan Yozish</a>
-    </footer>
 
+
+        <div class="card">
+
+            <div class="rasm">
+                <h3>Shkaf - 3 Eshikli</h3>
+                <p>Katta shkaf ko'p joyli</p>
+                <div class="narx">4 200 000 so'm</div>
+                <a class="btn" href="https://t.me/Arslon_Mebel_bot?text=Salom! Shkaf - 3 Eshikli ni olmoqchiman">Buyurtma</a>
+            </div>
+
+
+            <div class="card">
+
+                <div class="rasm"></div>
+                <h3>Oshxona Stoli</h3>
+                <p>6 kishilik, mustahkam</p>
+                <idv class="narx">1 800 000 so'm</idv>
+                <a class="btn" href="https://t.me/Arslon_Mebel_bot?text=Salom! Oshxona Stoli ni olmoqchiman">Buyurtma</a>
+            </div>
+
+
+            <div class="card">
+                
+                <div class="rasm"></div>
+                <h3>Yotoq to'plami</h3>
+                <p>Krovat + 2 tumbochka</p>
+                <div class="narx">7 500 000 so'm</div>
+                <a class="btn"  href="https://t.me/Arslon_Mebel_bot?text=Salom Yotoq To'plami ni olmoqchiman">Buyurtma</a>
+            </div>
+
+
+        </div>
+
+        <footer>
+            <p> +998 94 167 10 28</p>
+            <p>Arslon Mebel 2026</p>
+        </footer>
+
+        <script src="script.js"></script>
 </body>
+</head>
 
 </html>

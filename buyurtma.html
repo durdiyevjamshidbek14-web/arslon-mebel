@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Buyurtma - Arslon Mebel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Bosh sahifa</a>
+        <a href="katalog.html">Katalog</a>
+        <a href="buyurtma.html">Buyurtma</a>
+    </nav>
+
+    <h1>BUYURTMA</h1>
+    <label>Mebel turi:</label>
+
+    <select id="mebelTuri">
+        <option value="500000">Divan - 500 000</option>
+        <option value="800000">Shkaf - 800 000</option>
+    </select>
+
+    <label>Soni:</label>
+    <input type="number" id="soni" value="1" min="1">
+    <button class="btn" onclick="hisobla()">Hisoblash</button>
+    <p id="natija">Jami: 0 so'm</p>
+    <a href="https://t.me/Arslon_Mebel_bot?text=Salom  divan ni  olmoqchiman" class="btn">Buyurtma</a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
